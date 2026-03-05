@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "rvGocqgPvwMdu1WWMokQKSI2hVPFTQ5FoM2jx7OVbZQ=",
+  "Source": "LibraryService",
+  "BasePath": "_content/LibraryService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
